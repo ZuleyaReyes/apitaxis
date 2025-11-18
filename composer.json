@@ -1,0 +1,7 @@
+{
+  "name": "api/taxis",
+  "description": "API en PHP para Railway",
+  "require": {
+    "ext-pdo": "*"
+  }
+}
